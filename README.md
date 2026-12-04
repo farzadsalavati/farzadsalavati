@@ -1,16 +1,61 @@
-## Hi there 👋
+# Farzad Salavati
 
-<!--
-**farzadsalavati/farzadsalavati** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### M.Sc. Student | Software Developer
 
-Here are some ideas to get you started:
+### Artificial Intelligence & Computer Vision
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## About Me
+
+I am a master's student at Islamic Azad University
+and a software developer interested in artificial
+intelligence, computer vision, and deep learning.
+
+My academic interests include image processing,
+road lane detection, semantic segmentation, and
+intelligent transportation systems.
+
+## Education
+
+- M.Sc. Student
+- Islamic Azad University
+
+## Technical Interests
+
+- Python
+- OpenCV
+- Computer Vision
+- Deep Learning
+- Image Processing
+- Software Development
+- Git and GitHub
+
+## Research Interests
+
+- Road Lane Detection
+- Semantic Segmentation
+- Intelligent Transportation Systems
+- Deep Learning Applications
+- Image Processing
+
+## Featured Project
+
+### Road Lane Detection and Segmentation
+
+An academic project focused on road lane detection
+using classical computer vision techniques.
+
+[View Project](https://github.com/farzadsalavati/road-lane-detection-lab)
+
+## Research Reference
+
+[TwinLiteNet](https://github.com/chequanghuy/TwinLiteNet)
+
+## Contact
+
+[GitHub Profile](https://github.com/farzadsalavati)
+
+---
+
+_Learning, Researching, Building and Innovating._
